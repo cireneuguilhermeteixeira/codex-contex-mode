@@ -1,0 +1,5 @@
+# Add this to ~/.codex/config.toml
+
+[mcp_servers.codex-context-mode]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/codex-context-mode/src/server.js"]

@@ -1,0 +1,17 @@
+{
+  "name": "codex-context-mode",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal MCP-first context mode prototype for Codex CLI",
+  "bin": {
+    "codex-context-mode": "./src/server.js"
+  },
+  "scripts": {
+    "start": "node ./src/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^3.25.0"
+  }
+}
